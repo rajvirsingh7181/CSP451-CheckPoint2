@@ -85,4 +85,7 @@ Yes — it’s **three backticks**.
 ### So the final lines you should type while you see `>` are:
 ```text
 
+HEAD
 CONFLICT_LINE: version from conflict/one
+CONFLICT_LINE: version from conflict/two
+conflict/two
