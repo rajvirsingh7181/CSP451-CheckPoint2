@@ -18,4 +18,4 @@ router.get("/users", getUsers);
 // POST /api/users
 router.post("/users", createUser);
 
-module.exports = router;
+module.exports = { router };
